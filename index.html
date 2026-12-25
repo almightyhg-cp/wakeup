@@ -37,7 +37,7 @@
 <div class="wrap">
   <h1>Privacy Policy — Wake Mission</h1>
   <p class="lang"><strong>English</strong> · <a href="ko.html">한국어</a></p>
-  <p class="eff"><strong>Effective date: December 20, 2026</strong></p>
+  <p class="eff"><strong>Effective date: December 26, 2026</strong></p>
 
   <p>Wake Mission ("the App", "we", "us") is an alarm-clock app that makes you complete
   missions (math, memory, shake, typing, etc.) to dismiss the alarm. This Privacy
@@ -49,20 +49,33 @@
   file yourself to a location you choose.</p>
 
   <h2>1. Information we collect</h2>
-  <p><strong>We (the developer) do not operate a server and do not receive your alarms or settings.</strong>
-  The App has no backend and no sign-in. Usage analytics are collected through Google Firebase Analytics (section 4) and ads through Google AdMob (section 3), both processed by Google.</p>
-  <p>Data created while you use the App is stored locally on your device only:</p>
+  <p><strong>Information that leaves your device</strong> is collected by the Google services built into the App:
+  Google AdMob for ads (section 3), Google Firebase Analytics for usage analytics (section 4), and Google Play for
+  payments, app updates and ratings (section 4).</p>
+  <p><strong>We (the developer) do not operate a server and do not receive your alarms, wake records or settings.</strong>
+  The following data, created while you use the App, is stored only on your device:</p>
   <ul>
-    <li>Alarm times, repeat days, selected missions, alarm sound and volume</li>
-    <li>App preferences (language, theme, coins, in-app settings)</li>
+    <li>Alarm times, repeat days, selected missions, alarm sound and volume, alarm labels</li>
+    <li>Wake records (successful dates and times, how long the mission took), daily-challenge stamps, game records</li>
+    <li>Coins and owned mascots, and app preferences such as language and theme</li>
     <li>A custom ringtone file you pick, copied into the App's private storage</li>
+    <li>Your Remove ads (Pro) purchase record (product name, purchase time, and a one-way hash of the purchase token)
+      and your ad consent choices</li>
+    <li>Diagnostic counters, such as how often an ad was loaded or a mission was ended with the safe exit</li>
   </ul>
-  <p>You can erase all of this at any time by clearing the App's storage or uninstalling the App.</p>
+  <p>You can erase all of this at any time by clearing the App's storage or uninstalling the App. Android's automatic
+  backup is turned off for the App, so this data is not backed up to Google Drive automatically.</p>
+
+  <h3>Device identifier check</h3>
+  <p>To recognize the developer's own test devices, the App reads the Android advertising ID and the device ID
+  (ANDROID_ID) and compares them on your device. The App does not store or send these two values for this purpose. The
+  device ID is shown on the Settings screen for support and testing; we do not know it unless you copy it and send it to
+  us. For how Google AdMob collects the advertising ID for ads, see section 3.</p>
 
   <h3>Backup export and restore</h3>
   <p>When you tap <strong>Export backup</strong> in Settings, the App writes your alarms (times, repeat
-  days, missions, etc.), wake records (successful dates and wake-up times), daily-challenge stamps,
-  coins and owned mascots, and theme and sound-effect settings into a single JSON file and saves it
+  days, missions, etc.), wake records (successful dates, wake-up times and durations),
+  daily-challenge stamps, coins and owned mascots, game records and settings, and theme and sound-effect settings into a single JSON file and saves it
   <strong>to the location you choose in the system file-save dialog</strong>. Restoring reads a backup
   file you pick and overwrites the current data. The file is never sent to us; if you save it to a
   cloud storage service or another location, that service's policies apply.</p>
@@ -72,13 +85,17 @@
   permission. It does not take, store, or transmit photos.</p>
 
   <h2>3. Advertising (Google AdMob)</h2>
-  <p>The App shows ads in the practice/menu area using <strong>Google AdMob</strong>. AdMob is
-  provided by Google and may collect and process information to serve and measure ads, including:</p>
+  <p>The App shows rewarded ads through <strong>Google AdMob</strong>. An ad plays only when you choose it, for example
+  to get more mini-game rounds or to double your arcade coins. There are no ads on the alarm or mission screens. An ad is
+  loaded in advance when you open a screen that offers one. If you buy Remove ads (Pro), the App does not request ads.</p>
+  <p>AdMob is provided by Google and collects and shares the following information for advertising, analytics and fraud
+  prevention:</p>
   <ul>
-    <li>Advertising identifier (Android Advertising ID), device identifiers</li>
-    <li>Device information (model, OS version, language, coarse location derived from IP)</li>
-    <li>IP address and ad interaction data</li>
-    <li>App performance and diagnostic information (for example, crash and ad-loading diagnostics)</li>
+    <li>Device identifiers, such as the Android advertising ID and the app set ID</li>
+    <li>IP address, and an approximate location estimated from it</li>
+    <li>App and ad interactions, such as app launches, taps and video views</li>
+    <li>App performance and diagnostic information, such as crash logs, app launch time, hang rate and energy usage</li>
+    <li>Device information, such as model, OS version and language</li>
   </ul>
   <p>This data is collected by Google, not by us. Please review Google's policies:</p>
   <ul>
@@ -89,8 +106,9 @@
   </ul>
 
   <h3>Consent in the EEA, UK and Switzerland</h3>
-  <p>Where required, the App uses Google's User Messaging Platform (UMP) to ask for your
-  consent before serving personalized ads, in line with GDPR. Consent is requested when
+  <p>When it starts, the App checks with Google's User Messaging Platform (UMP) whether consent is required in your region.
+  Where it is, the App asks for your consent before serving personalized ads, in line with GDPR. Your choices are stored on
+  your device. Consent is requested when
   you first launch the App. You can change or withdraw your choice at any time in
   <strong>Settings &gt; Ad privacy settings</strong> (see also section 4). If that menu is not shown in
   the version you have installed, you can instead clear the App's data in your device settings or reinstall
@@ -106,30 +124,38 @@
 
   <h2>4. Analytics (Google Firebase Analytics)</h2>
   <p>The App uses <strong>Firebase Analytics (Google Analytics for Firebase)</strong>, provided by Google,
-  to understand how the App is used and to improve it. Google processes this data on our behalf. We use it for
-  app improvement, ad performance measurement, and finding errors. It may include:</p>
+  to understand how the App is used and to improve it. Google processes this data on our behalf. We use it to
+  see which features are used, whether ad offers and ad loading work, and where errors occur, so that we can improve the
+  App. It collects:</p>
   <ul>
-    <li><strong>App usage events</strong> (aggregate, non-content events), such as creating an alarm, starting or
-      completing a mission, interacting with ads, and starting a purchase and its result</li>
-    <li><strong>Device identifiers</strong>, such as an app instance ID and the Android Advertising ID</li>
-    <li><strong>General information</strong>, such as device model, OS and app version, language, and country</li>
+    <li><strong>App usage events</strong>: creating and completing an alarm, starting and completing a mission (mission type,
+      difficulty and a time range for how long it took), arcade games, ad offers, loading and rewards, viewing the Pro
+      screen, starting a purchase and its result, screen views and sessions</li>
+    <li><strong>App instance ID</strong>: a random identifier created for each install of the App</li>
+    <li><strong>General information</strong>: device model, OS and app version, language, how the App was installed, and
+      an approximate location such as country, estimated from a masked IP address</li>
+    <li><strong>Purchase events</strong>: the product and amount of in-app purchases</li>
   </ul>
-  <p>We do <strong>not</strong> send your alarm times, photos, names of sound files you pick, or payment tokens
-  to Analytics. Advertising ID collection and ad personalization signals are turned off in the analytics settings.</p>
+  <p>We do <strong>not</strong> send your alarm times, wake records, names of sound files you pick, or payment tokens
+  to Analytics. <strong>Advertising ID collection is turned off</strong> in Firebase Analytics. The signals for using data for
+  advertising and for ad personalization are also always set to denied, regardless of region or consent, so analytics data
+  is not used for personalized ads.</p>
   <h3>Analytics consent in the EEA, UK and Switzerland</h3>
   <p>If you are in these regions, analytics is collected only if you agree, on the consent screen shown at first launch,
   to both "Store and/or access information on a device" (Purpose 1) and "Measure content performance" (Purpose 8).
   If you do not agree, nothing is collected. You can change or withdraw your choice at any time in
-  Settings &gt; Ad privacy settings, and the change applies immediately. In other regions analytics is on by default.</p>
+  Settings &gt; Ad privacy settings, and the change applies immediately. In other regions analytics is on by
+  default, and the App has no separate setting to turn it off.</p>
   <h3>In-app purchases (Google Play Billing)</h3>
   <p>The "Remove ads (Pro)" purchase is processed by <strong>Google Play</strong> Billing. Google receives your payment
-  and billing details; we do not. The App only stores, on your device, the purchase state Google Play reports
-  (purchased, pending, refunded) to turn ads off, and does not send purchase information to our servers.
-  If analytics is on, Firebase Analytics automatically records the purchase event (product and amount).</p>
-  <p>Analytics data may be linked with AdMob to measure ad performance. Where required, collection and ad
-  personalization follow the consent you give in the Google User Messaging Platform (UMP) prompt (see section 3),
-  and you can manage ad personalization in your device's ad settings (reset or delete the advertising ID) or in
-  Google's ad settings. For details, see:</p>
+  and billing details; we do not. The App checks the purchase state Google Play reports to turn on Pro
+  features such as ad removal, and stores only the purchase record described in section 1 on your device. It does not send
+  purchase information to servers of ours. If analytics is on, Firebase Analytics automatically records the purchase event
+  (product and amount).</p>
+  <h3>App updates and ratings (Google Play)</h3>
+  <p>The App checks with Google Play for a new version and may show a rating prompt. Ratings and reviews you submit are
+  published on Google Play. Google Play's policies apply to the information processed for this.</p>
+  <p>For details about analytics and Google Play, see:</p>
   <ul>
     <li>How Google uses information from sites or apps that use its services:
       <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
@@ -144,7 +170,7 @@
     <li>Recipient: Google LLC (contact: <a href="https://support.google.com/policies">https://support.google.com/policies</a>)</li>
     <li>Countries: the United States and other countries where Google operates servers</li>
     <li>When and how: from time to time while you use the App, over encrypted connections (TLS)</li>
-    <li>Items and purposes: as described in sections 3 (Advertising) and 4 (Analytics, in-app purchases)</li>
+    <li>Items and purposes: as described in sections 3 (Advertising) and 4 (Analytics, in-app purchases, updates and ratings)</li>
     <li>Retention: according to each service's retention policy (analytics: the retention period set in Google Analytics)</li>
     <li>If you do not want your information transferred, you can stop using or delete the App; users in the EEA, UK and
       Switzerland can withdraw analytics consent in Ad privacy settings.</li>
@@ -166,24 +192,34 @@
       because the alarm library the App uses requires it; it relates to applying your chosen alarm volume
       when the alarm rings. The App does not read or change your Do Not Disturb settings and does not
       separately ask you to grant this permission.</li>
+    <li><strong>Read storage (READ_EXTERNAL_STORAGE)</strong>: declared by the alarm library. The App does not separately
+      ask for it, and reads only the ringtone and backup files you pick in the system file picker.</li>
+    <li><strong>Internet and network state</strong>: needed for ads, analytics, the consent check and payments.</li>
+    <li><strong>Advertising ID and Android ad services (AD_ID, ACCESS_ADSERVICES_*)</strong>: used by Google AdMob to serve
+      and measure ads. The advertising ID is also read for the test-device check described in section 1.</li>
+    <li><strong>Google Play billing and install source</strong>: used for in-app purchases and for analytics (how the App
+      was installed).</li>
   </ul>
-  <p>Permissions are used only for the features above and are not used to collect personal data.</p>
+  <p>Apart from the internet, advertising and Google Play permissions, these permissions are not used to collect
+  information.</p>
 
   <h2>6. Children</h2>
   <p>The App is <strong>not directed to children under 13</strong> (or the equivalent minimum age in
   your country). We do not knowingly collect personal information from children.</p>
 
   <h2>7. Data retention and security</h2>
-  <p>Because we have no servers, we do not store your data. All app data lives on your
-  device and is removed when you clear the App's data or uninstall it. Information
-  processed by Google for ads and analytics is handled under Google's policies.</p>
+  <p>Your alarms, records and settings exist only on your device and are removed when you clear the App's data or
+  uninstall it. We have no servers of our own. Analytics data is kept for the retention period set in Google Analytics,
+  where we view usage statistics; it contains nothing that directly identifies you, such as your name or email address.
+  Ad and payment information is kept under Google's policies. Information sent to Google services is encrypted in transit
+  (TLS).</p>
 
   <h2>8. Your rights</h2>
   <p>Depending on your region (e.g., GDPR in the EEA/UK, CCPA/CPRA in the US), you may
   have rights to access, delete, or restrict processing of personal data, and to
-  opt out of personalized ads. Because the developer holds no personal data, such
-  requests primarily concern Google's ad data — see Google's policies above. You may
-  also contact us using the details below.</p>
+  opt out of personalized ads. Ad and payment information is processed by Google, so you
+  can manage it directly through the Google policies and settings linked above. For requests about analytics data, or
+  anything else, contact us using the details below.</p>
 
   <h2>9. Changes to this policy</h2>
   <p>We may update this Privacy Policy. Material changes will be reflected by updating
